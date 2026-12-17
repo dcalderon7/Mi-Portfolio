@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="ReparaCerca, app Android para encontrar servicios de reparación cercanos.">
+<title>ReparaCerca | David Calderón</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+<link rel="stylesheet" href="../css/misestilos.css">
+</head>
+<body>
+
+<header class="navbar">
+  <div class="contenedor nav-contenido">
+    <a href="../index.html" class="logo"><i class="bi bi-code-slash"></i><span>David Calderón</span></a>
+    <button class="menu-movil" id="menuMovil" aria-label="Abrir menú"><i class="bi bi-list"></i></button>
+    <nav class="nav-enlaces" id="navEnlaces">
+      <a href="../index.html#inicio">Inicio</a>
+      <a href="../index.html#sobre-mi">Sobre mí</a>
+      <a href="../index.html#proyectos" class="activo">Proyectos</a>
+      <a href="../index.html#habilidades">Habilidades</a>
+      <a href="../index.html#contacto">Contacto</a>
+    </nav>
+    <a href="../archivos/curriculum.pdf" class="btn btn-cv" download><i class="bi bi-download"></i> Descargar CV</a>
+  </div>
+</header>
+
+<main class="seccion detalle">
+  <div class="contenedor">
+    <a href="../index.html#proyectos" class="volver-proyectos"><i class="bi bi-arrow-left"></i> Volver a proyectos</a>
+    <div class="detalle-layout">
+      <div class="detalle-portada">
+        <img src="https://picsum.photos/seed/reparacerca/900/600" alt="Pantalla conceptual de ReparaCerca">
+      </div>
+      <div class="detalle-info">
+        <span class="etiqueta">APP ANDROID</span>
+        <h1>ReparaCerca</h1>
+        <div class="tecnologias"><span class="t-verde">Android</span><span>Kotlin</span><span class="t-morado">Firebase</span></div>
+        <p>ReparaCerca conecta a las personas con servicios de reparación cercanos. La idea es encontrar ayuda rápido, con una interfaz clara para ver el servicio, la zona y la forma de contacto.</p>
+      </div>
+    </div>
+    <div class="detalle-bloques">
+      <article class="detalle-bloque">
+        <h2>Qué hace la app</h2>
+        <ul>
+          <li><i class="bi bi-check-circle-fill"></i> Muestra servicios de reparación disponibles en la zona.</li>
+          <li><i class="bi bi-check-circle-fill"></i> Permite ver la información básica de cada servicio.</li>
+          <li><i class="bi bi-check-circle-fill"></i> Guarda y consulta datos con Firebase.</li>
+          <li><i class="bi bi-check-circle-fill"></i> Prioriza una navegación simple, rápida y funcional.</li>
+        </ul>
+      </article>
+      <article class="detalle-bloque">
+        <h2>Cómo está hecha</h2>
+        <p>Está desarrollada en Kotlin para Android. Firebase se usa para manejar la información de los servicios, de modo que la app pueda mostrar datos actualizados sin complicar la interfaz.</p>
+        <div class="pila">
+          <span class="tecnologias"><span>Kotlin</span><span class="t-morado">Firebase</span><span class="t-verde">Android Studio</span></span>
+        </div>
+      </article>
+    </div>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="contenedor footer-contenido">
+    <a href="../index.html" class="logo"><i class="bi bi-code-slash"></i><span>David Calderón</span></a>
+    <p>Gracias por visitar mi portafolio. <i class="bi bi-heart-fill"></i></p>
+    <div class="footer-redes">
+      <a href="https://github.com/DavidCalderon" target="_blank" aria-label="GitHub"><i class="bi bi-github"></i></a>
+      <a href="https://www.linkedin.com/in/david-calderon" target="_blank" aria-label="LinkedIn"><i class="bi bi-linkedin"></i></a>
+      <a href="mailto:david.calderon.ari@gmail.com" aria-label="Correo"><i class="bi bi-envelope"></i></a>
+    </div>
+  </div>
+  <div class="copyright">© <span id="anio"></span> David Calderón Arrieta. Todos los derechos reservados.</div>
+</footer>
+<button class="volver-arriba" id="volverArriba" aria-label="Volver arriba"><i class="bi bi-arrow-up"></i></button>
+<script src="../js/logica.js"></script>
+</body>
+</html>
